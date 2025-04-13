@@ -6,7 +6,7 @@ The steps below assume you're already familiar with OBS.
 
 1. Open OBS
 2. Add a new [browser source](https://obsproject.com/kb/browser-source)
-3. Under Properties for the browser source, set the following properties:
+3. Under Properties for the browser source, set the following values:
     * URL: `https://xblbaseball.github.io/ticker/news`
     * Width: 1920
     * Height: 1080
